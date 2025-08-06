@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Sekolah Interaktif</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fikstry.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="slideshow">
+      <div class="slide" onclick="goToSection('profil')">
+        <img src="assets/img/school.jpg" alt="Profil">
+      </div>
+      <div class="slide" onclick="goToSection('berita')">
+        <img src="https://via.placeholder.com/1200x400?text=Berita+Terbaru" alt="Berita">
+      </div>
+      <div class="slide" onclick="goToSection('galeri')">
+        <img src="https://via.placeholder.com/1200x400?text=Galeri+Kegiatan" alt="Galeri">
+      </div>
+    </div>
+    <div class="overlay">
+      <h1>Selamat Datang di SMP Cerdas Bangsa</h1>
+      <p>"Menjadi Generasi Hebat, Cerdas, dan Berkarakter"</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#profil">Profil</a>
+    <a href="#berita">Berita</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <section id="profil">
+    <h2>Profil Sekolah</h2>
+    <p>SMP Cerdas Bangsa adalah sekolah unggulan yang mengedepankan karakter, ilmu pengetahuan, dan teknologi.</p>
+  </section>
+
+  <section id="berita">
+    <h2>Berita Terbaru</h2>
+    <p>- Pendaftaran siswa baru telah dibuka!</p>
+    <p>- SMP Cerdas Bangsa menjuarai lomba debat tingkat kota.</p>
+  </section>
+
+  <section id="galeri">
+    <h2>Galeri Kegiatan</h2>
+    <img src="https://via.placeholder.com/600x300" alt="Kegiatan 1" style="width: 100%; margin-top: 1rem;">
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak Kami</h2>
+    <p>Email: info@smpcerdas.sch.id</p>
+    <p>Telepon: (021) 123-4567</p>
+  </section>
+
+  <footer>
+    &copy; 2025 SMP Cerdas Bangsa. All rights reserved.
+  </footer>
+
+  <script src="fikstry.js"></script>
+</body>
+</html>
